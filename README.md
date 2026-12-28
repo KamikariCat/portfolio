@@ -6,7 +6,7 @@ Some of these started as experiments. Some became real products. The common part
 
 ## Projects
 
-### [Sky Harbor](portfolio/sky-harbor.md)
+### [Sky Harbor](projects/sky-harbor/sky-harbor.md)
 
 A multiplayer space-strategy prototype built around a custom 2D galaxy model.
 
@@ -16,7 +16,7 @@ Built as a solo project covering game design, UI/UX, visual direction, lore, bac
 
 ---
 
-### [Analytics Platform](portfolio/analytics-platform.md)
+### [Analytics Platform](projects/analytics-platform.md)
 
 An internal analytics application that replaced a manual Excel-based reporting workflow.
 
@@ -26,7 +26,9 @@ The project evolved from a small Bun script that calculated totals for a few tho
 
 ---
 
-### [LoveLink](portfolio/lovelink.md)
+### [LoveLink](https://lovelink.date/)
+
+[Case study](projects/lovelink.md)
 
 A Discord-based dating product built around profile discovery, mutual matching, and consent-based contact exchange.
 
@@ -36,7 +38,9 @@ The product uses Discord itself as the interface: messages and interactive compo
 
 ---
 
-### [VoiceRoomsBot](portfolio/voiceroomsbot.md)
+### [VoiceRoomsBot](https://vrb-docs.netlify.app/)
+
+[Case study](projects/voiceroomsbot.md)
 
 A Discord bot for creating temporary private voice rooms.
 
@@ -44,7 +48,7 @@ The project grew organically to **more than 14,000 Discord servers at its peak**
 
 ## Professional Experience
 
-### [NUR.KZ](portfolio/nur-kz.md)
+### [NUR.KZ](https://nur.kz/)
 
 One of Kazakhstan's major digital media platforms. I worked on NUR.KZ as part of the frontend team at **Genesis**, contributing to production features inside a large existing codebase.
 
@@ -54,7 +58,7 @@ This was my experience working within an established production team, with code 
 
 ## Library
 
-### [NoriStore](libraries/nori-store.md)
+### [NoriStore](projects/nori-store.md)
 
 A small TypeScript state-management library built around a simple observable store model.
 
